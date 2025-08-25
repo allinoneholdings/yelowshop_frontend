@@ -1,4 +1,4 @@
-This the front end of the yelow shop
+This is the front end of the yelow shop
 
 # React + Vite
 
