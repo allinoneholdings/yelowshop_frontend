@@ -1,29 +1,81 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+/* Import the Montserrat font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Source+Sans+Pro:wght@400;600&display=swap');
+
+/* Tailwind CSS Directives */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Base Layer Customization */
 @layer base {
   html {
-    font-family: 'Inter', sans-serif;
+    /* Set Montserrat as the primary font */
+    font-family: 'Montserrat', sans-serif;
   }
   body {
+    /* Apply base background and text colors */
     @apply bg-white text-gray-900;
   }
 }
+
+/* Component Layer Customization */
 @layer components {
+  /* Primary Button Style */
   .btn-primary {
-    @apply bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
+    @apply bg-primary-500 hover:bg-primary-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
   }
+  /* Secondary Button Style */
   .btn-secondary {
     @apply bg-secondary-500 hover:bg-secondary-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
   }
+  /* Outline Button Style */
   .btn-outline {
     @apply border-2 border-primary-500 text-primary-500 hover:bg-primary-500 hover:text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
   }
+  /* Card Style */
   .card {
     @apply bg-white rounded-xl shadow-lg border border-gray-100;
   }
+  /* Input Field Style */
   .input-field {
-    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+  }
+}
+
+/* Utility Layer Customization */
+@layer utilities {
+  /* Define your brand's primary and secondary colors */
+  .text-primary-500 {
+    color: #FCBD14; /* Yelow Primary */
+  }
+  .bg-primary-500 {
+    background-color: #FCBD14; /* Yelow Primary */
+  }
+  .bg-primary-600 {
+    background-color: #e3ab12; /* Darker Yelow for hover */
+  }
+  .border-primary-500 {
+    border-color: #FCBD14; /* Yelow Primary */
+  }
+  .ring-primary-500 {
+    --tw-ring-color: #FCBD14; /* Yelow Primary for focus rings */
+  }
+
+  .text-secondary-500 {
+    color: #5F2973; /* Purple Secondary */
+  }
+  .bg-secondary-500 {
+    background-color: #5F2973; /* Purple Secondary */
+  }
+  .bg-secondary-600 {
+    background-color: #4d215c; /* Darker Purple for hover */
+  }
+
+  /* General text colors */
+  .text-gray-500 {
+    color: #6B7280;
+  }
+  .text-gray-900 {
+    color: #111827;
   }
 }

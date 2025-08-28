@@ -1,14 +1,12 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import HomePage from './pages/HomePage';
+import { BrowserRouter} from 'react-router-dom';
+import Router from './routes/index';
+
 
 function App() {
   return (
-    <Router>
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="*" element={<div>404 - Page Not Found</div>} />
-        </Routes>
-    </Router>
+    <BrowserRouter>
+        <Router />
+    </BrowserRouter>
   );
 }
 
