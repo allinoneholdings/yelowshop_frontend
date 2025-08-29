@@ -18,6 +18,13 @@
 const Paths = {
     // ** default paths
     HOME:() => '/',
+    PACKAGES:() => '/packages',
+    PRODUCTS:() => '/products',
+    CONTACT:() => '/contact',
+    CART:() => '/cart',
+    ACCOUNT:() => '/account',
+    ABOUT:() => '/about',
+    CATEGORY:(category) => `/category/${category}`,
 }
 
 export default Paths;
